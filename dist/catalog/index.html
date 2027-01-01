@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="УЗТА-МСК — трубопроводная арматура в Москве. Каталог и контакты.">
+<title>Каталог — УЗТА-МСК</title>
+<link rel="stylesheet" href="../style.css">
+<script src="../products.js" defer></script>
+<script src="../catalog.js" defer></script>
+</head>
+<body>
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="logo" href="../"><img src="../logo.svg" width="126" height="106" alt="УЗТА-МСК"></a>
+    <nav class="nav" aria-label="Основная навигация">
+      <a href="../">Главная</a>
+      <a href="../catalog/" aria-current="page">Каталог</a>
+      <a href="../contacts/">Контакты</a>
+    </nav>
+    <a class="head-phone" href="tel:+79152759065">+7 (915) 275-90-65</a>
+  </div>
+</header>
+<main>
+  <section class="catalog" id="catalog" aria-labelledby="catalog-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div><h1 id="catalog-title">Каталог продукции</h1></div>
+        <label class="search"><span class="sr-only">Поиск по каталогу</span><input id="search" type="search" placeholder="Название или характеристика"></label>
+      </div>
+      <div class="filters" id="filters" role="group" aria-label="Категории товаров"></div>
+      <p class="sr-only" role="status" id="catalog-status"></p>
+      <div class="grid" id="products"></div>
+      <p class="empty" id="empty" hidden>По вашему запросу ничего не найдено, попробуйте другое название или категорию.</p>
+      <noscript><p>Включите JavaScript для просмотра каталога или свяжитесь с нами через раздел «Контакты».</p></noscript>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap"><strong>ООО «УЗТА-МСК»</strong><span>ИНН 9725175710 · ОГРН 1247700826163</span></div></footer>
+<template id="product-template">
+  <article class="card"><p class="kind"></p><h3></h3><p class="details"></p><button class="btn" type="button">Подробнее</button></article>
+</template>
+<dialog id="product-dialog" aria-labelledby="product-name">
+  <form method="dialog"><button class="close" aria-label="Закрыть">×</button></form>
+  <h2 id="product-name"></h2>
+  <p id="product-details"></p>
+  <p>Уточните у менеджера наличие, цену и сроки поставки.</p>
+  <div class="actions"><a class="btn" id="product-email">Запросить по почте</a><a class="btn ghost" href="tel:+79152759065">Позвонить</a></div>
+</dialog>
+</body>
+</html>
